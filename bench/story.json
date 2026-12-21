@@ -1,0 +1,12 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Write a long travel story in many short sections. Follow a traveler from the coast through mountains and villages, describe the people, weather and meals, and continue the story for at least fifteen detailed sections."
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 1000,
+  "enable_thinking": false
+}

@@ -1,0 +1,9 @@
+workload	sample	prompt_tokens	reused	prefill_s	prefill_tok_s	ttft_s	gen_tokens	decode_s	decode_tok_s	accept	finish
+story	1	44	0	2.96	14.9	2.96	1000	36.97	27.0	0.23	length
+story	2	44	0	1.23	35.7	2.38	1000	34.65	28.9	0.25	length
+code	1	52	0	1.57	33.2	2.68	1000	18.18	55.0	0.66	length
+code	2	52	0	1.55	33.5	2.70	1000	18.14	55.1	0.66	length
+long prompt	1	15825	0	43.42	364.5	44.54	64	2.81	22.7	0.47	length
+long prompt	2	65095	0	155.24	419.3	156.31	64	2.97	21.6	0.44	length
+long prompt	3	131139	0	306.09	428.4	307.33	64	3.29	19.4	0.38	length
+long prompt	4	246726	0	588.46	419.3	589.76	64	3.28	19.5	0.45	length

@@ -1,0 +1,6 @@
+# The overlay installer compares the bytes here with the patch's Git blob IDs.
+overlay/** -text
+patches/*.patch -text
+data/*.npy binary
+data/*.json -text
+*.sh text eol=lf

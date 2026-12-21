@@ -1,0 +1,5 @@
+target_tokens	prompt_tokens	generated_tokens	visible_answer_chars
+16000	15825	64	0
+64000	65095	64	0
+128000	131139	64	0
+240000	246726	64	0

@@ -1,0 +1,17 @@
+DeepSeek-V4.1-Flash on Tenstorrent Blackhole
+
+This software overlays the following version of tt-metal
+https://github.com/tenstorrent/tt-metal/tree/cf6ec3d1285cc385c02eec04be3879134770f9ff
+
+tt-metal
+Copyright 2026 Tenstorrent USA, Inc.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The overlay modifies TT-Metal mesh submission, TTNN bindings and expert
+compute kernels. It adds a four-card inference path and adapts the shared
+chat HTTP handlers. The patch contains the same changes as the overlay.
+Individual files retain their original copyright and license notices.
+
+The reference code in models/demos/blackhole/deepseek_v41/reference/deepseek
+is copyright (c) 2023 DeepSeek and distributed under the MIT License included
+in that directory. The model weights are distributed separately by DeepSeek.
